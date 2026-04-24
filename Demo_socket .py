@@ -20,6 +20,12 @@ try:
                 positionNumeroSerie = ligne.find(' ') + 1
                 numeroSerie = ligne[positionNumeroSerie:-3]
         #print(f"Numéro de série : {numeroSerie}")
+        for ligne in lignes:
+            if ligne.find("PAPP") != -1:
+                #print("Trouvé")
+                positionpuissanceapparente  = ligne.find(' ') + 1
+                puissanceapparente = ligne[positionpuissanceapparente:-3]
+        print(f"puissanceapparentee : {puissanceapparente}")
 except(socket.timeout, socket.error) as e:
     print(f"Erreur de réseau : {e}")
  
