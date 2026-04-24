@@ -13,12 +13,13 @@ try:
         trames = s.recv(1024).decode('ascii', errors='ignore')
         lignes = trames.split("\n")
         #print(lignes)
+        print(trames)
         for ligne in lignes:
             if ligne.find("ADCO") != -1:
                 #print("Trouvé")
                 positionNumeroSerie = ligne.find(' ') + 1
                 numeroSerie = ligne[positionNumeroSerie:-3]
-        print(f"Numéro de série : {numeroSerie}")
+        #print(f"Numéro de série : {numeroSerie}")
 except(socket.timeout, socket.error) as e:
     print(f"Erreur de réseau : {e}")
  
