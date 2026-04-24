@@ -26,6 +26,12 @@ try:
                 positionpuissanceapparente  = ligne.find(' ') + 1
                 puissanceapparente = ligne[positionpuissanceapparente:-3]
         print(f"puissanceapparentee : {puissanceapparente}")
+        for ligne in lignes:
+            if ligne.find("HCHC") != -1:
+                #print("Trouvé")
+                positionheurecreuse  = ligne.find(' ') + 1
+                Heurecreuse = ligne[positionheurecreuse:-3]
+        print(f"Heurecreuse : {Heurecreuse}")
 except(socket.timeout, socket.error) as e:
     print(f"Erreur de réseau : {e}")
  
