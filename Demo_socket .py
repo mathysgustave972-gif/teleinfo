@@ -12,8 +12,8 @@ try:
         time.sleep(4)
         trames = s.recv(1024).decode('ascii', errors='ignore')
         lignes = trames.split("\n")
-        #print(lignes)
-        print(trames)
+        print(lignes)
+        #print(trames)
         for ligne in lignes:
             if ligne.find("ADCO") != -1:
                 #print("Trouvé")
